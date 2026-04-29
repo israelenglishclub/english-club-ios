@@ -1,0 +1,20 @@
+{
+  "appId": "com.englishclub.app",
+  "appName": "English Club",
+  "webDir": "dist",
+  "server": {
+    "url": "https://alphabet-garden-63aebfb5.base44.app/",
+    "cleartext": false
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlayWebView": false,
+      "style": "DARK"
+    }
+  },
+  "allowNavigation": [
+    "alphabet-garden-63aebfb5.base44.app",
+    "*.base44.app",
+    "*.base44.apps"
+  ]
+}

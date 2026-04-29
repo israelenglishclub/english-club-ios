@@ -1,0 +1,291 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.englishclub.app"
+4    android:versionCode="2"
+5    android:versionName="2.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="36" />
+10
+11    <!-- Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:33:1-63
+12-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:33:18-60
+13    <uses-permission android:name="com.android.vending.BILLING" />
+13-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:34:1-63
+13-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:34:18-60
+14
+15    <queries>
+15-->[:capacitor-camera] C:\dev\english-club\node_modules\@capacitor\camera\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:7:5-11:15
+16        <intent>
+16-->[:capacitor-camera] C:\dev\english-club\node_modules\@capacitor\camera\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:8:9-10:18
+17            <action android:name="android.media.action.IMAGE_CAPTURE" />
+17-->[:capacitor-camera] C:\dev\english-club\node_modules\@capacitor\camera\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:9:13-73
+17-->[:capacitor-camera] C:\dev\english-club\node_modules\@capacitor\camera\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:9:21-70
+18        </intent>
+19        <intent>
+19-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:13:9-15:18
+20            <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+20-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:14:13-91
+20-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:14:21-88
+21        </intent>
+22        <intent>
+22-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:16:9-18:18
+23            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+23-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:17:13-116
+23-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:17:21-113
+24        </intent>
+25    </queries>
+26
+27    <permission
+27-->[androidx.core:core:1.17.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\11094a199bb7945826b161d8a9c17beb\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+28        android:name="com.englishclub.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+28-->[androidx.core:core:1.17.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\11094a199bb7945826b161d8a9c17beb\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+29        android:protectionLevel="signature" />
+29-->[androidx.core:core:1.17.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\11094a199bb7945826b161d8a9c17beb\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+30
+31    <uses-permission android:name="com.englishclub.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+31-->[androidx.core:core:1.17.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\11094a199bb7945826b161d8a9c17beb\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+31-->[androidx.core:core:1.17.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\11094a199bb7945826b161d8a9c17beb\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+32    <!-- <uses-sdk android:minSdkVersion="14"/> -->
+33    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+33-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\91cab33f7cebd26cffb6abbb3512dae5\transformed\transport-backend-cct-3.1.8\AndroidManifest.xml:24:5-79
+33-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\91cab33f7cebd26cffb6abbb3512dae5\transformed\transport-backend-cct-3.1.8\AndroidManifest.xml:24:22-76
+34
+35    <application
+35-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:3:5-30:19
+36        android:allowBackup="true"
+36-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:4:9-35
+37        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+37-->[androidx.core:core:1.17.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\11094a199bb7945826b161d8a9c17beb\transformed\core-1.17.0\AndroidManifest.xml:28:18-86
+38        android:extractNativeLibs="false"
+39        android:icon="@mipmap/ic_launcher"
+39-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:5:9-43
+40        android:label="@string/app_name"
+40-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:6:9-41
+41        android:roundIcon="@mipmap/ic_launcher_round"
+41-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:7:9-54
+42        android:supportsRtl="true"
+42-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:8:9-35
+43        android:theme="@style/AppTheme" >
+43-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:9:9-40
+44        <activity
+44-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:10:9-21:20
+45            android:name="com.englishclub.app.MainActivity"
+45-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:12:13-41
+46            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode|navigation|density"
+46-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:11:13-148
+47            android:exported="true"
+47-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:16:13-36
+48            android:label="@string/title_activity_main"
+48-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:13:13-56
+49            android:launchMode="singleTask"
+49-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:15:13-44
+50            android:theme="@style/AppTheme.NoActionBarLaunch" >
+50-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:14:13-62
+51            <intent-filter>
+51-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:17:13-20:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:18:17-69
+52-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:18:25-66
+53
+54                <category android:name="android.intent.category.LAUNCHER" />
+54-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:19:17-77
+54-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:19:27-74
+55            </intent-filter>
+56        </activity>
+57
+58        <provider
+59            android:name="androidx.core.content.FileProvider"
+59-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:24:13-62
+60            android:authorities="com.englishclub.app.fileprovider"
+60-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:25:13-64
+61            android:exported="false"
+61-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:26:13-37
+62            android:grantUriPermissions="true" >
+62-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:27:13-47
+63            <meta-data
+63-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:28:13-112
+64                android:name="android.support.FILE_PROVIDER_PATHS"
+64-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:28:24-74
+65                android:resource="@xml/file_paths" />
+65-->C:\dev\english-club\android\app\src\main\AndroidManifest.xml:28:75-109
+66        </provider>
+67
+68        <receiver
+68-->[com.revenuecat.purchases:purchases-store-amazon:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\04d6edadc7477c17b4b8677bb57c02d6\transformed\purchases-store-amazon-9.20.0\AndroidManifest.xml:8:9-15:20
+69            android:name="com.amazon.device.iap.ResponseReceiver"
+69-->[com.revenuecat.purchases:purchases-store-amazon:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\04d6edadc7477c17b4b8677bb57c02d6\transformed\purchases-store-amazon-9.20.0\AndroidManifest.xml:9:13-66
+70            android:exported="true"
+70-->[com.revenuecat.purchases:purchases-store-amazon:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\04d6edadc7477c17b4b8677bb57c02d6\transformed\purchases-store-amazon-9.20.0\AndroidManifest.xml:10:13-36
+71            android:permission="com.amazon.inapp.purchasing.Permission.NOTIFY" >
+71-->[com.revenuecat.purchases:purchases-store-amazon:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\04d6edadc7477c17b4b8677bb57c02d6\transformed\purchases-store-amazon-9.20.0\AndroidManifest.xml:11:13-79
+72            <intent-filter>
+72-->[com.revenuecat.purchases:purchases-store-amazon:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\04d6edadc7477c17b4b8677bb57c02d6\transformed\purchases-store-amazon-9.20.0\AndroidManifest.xml:12:13-14:29
+73                <action android:name="com.amazon.inapp.purchasing.NOTIFY" />
+73-->[com.revenuecat.purchases:purchases-store-amazon:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\04d6edadc7477c17b4b8677bb57c02d6\transformed\purchases-store-amazon-9.20.0\AndroidManifest.xml:13:17-77
+73-->[com.revenuecat.purchases:purchases-store-amazon:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\04d6edadc7477c17b4b8677bb57c02d6\transformed\purchases-store-amazon-9.20.0\AndroidManifest.xml:13:25-74
+74            </intent-filter>
+75        </receiver>
+76
+77        <activity
+77-->[com.revenuecat.purchases:purchases:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\5002bdfbaead85e9b74335a2dd0b52a8\transformed\purchases-9.20.0\AndroidManifest.xml:10:9-13:75
+78            android:name="com.revenuecat.purchases.amazon.purchasing.ProxyAmazonBillingActivity"
+78-->[com.revenuecat.purchases:purchases:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\5002bdfbaead85e9b74335a2dd0b52a8\transformed\purchases-9.20.0\AndroidManifest.xml:11:13-97
+79            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+79-->[com.revenuecat.purchases:purchases:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\5002bdfbaead85e9b74335a2dd0b52a8\transformed\purchases-9.20.0\AndroidManifest.xml:12:13-96
+80            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+80-->[com.revenuecat.purchases:purchases:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\5002bdfbaead85e9b74335a2dd0b52a8\transformed\purchases-9.20.0\AndroidManifest.xml:13:13-72
+81        <activity
+81-->[com.revenuecat.purchases:purchases:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\5002bdfbaead85e9b74335a2dd0b52a8\transformed\purchases-9.20.0\AndroidManifest.xml:14:9-18:74
+82            android:name="com.revenuecat.purchases.SimulatedStoreErrorDialogActivity"
+82-->[com.revenuecat.purchases:purchases:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\5002bdfbaead85e9b74335a2dd0b52a8\transformed\purchases-9.20.0\AndroidManifest.xml:15:13-86
+83            android:configChanges="orientation|screenSize"
+83-->[com.revenuecat.purchases:purchases:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\5002bdfbaead85e9b74335a2dd0b52a8\transformed\purchases-9.20.0\AndroidManifest.xml:16:13-59
+84            android:excludeFromRecents="true"
+84-->[com.revenuecat.purchases:purchases:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\5002bdfbaead85e9b74335a2dd0b52a8\transformed\purchases-9.20.0\AndroidManifest.xml:17:13-46
+85            android:theme="@android:style/Theme.Material.Dialog.Alert" />
+85-->[com.revenuecat.purchases:purchases:9.20.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\5002bdfbaead85e9b74335a2dd0b52a8\transformed\purchases-9.20.0\AndroidManifest.xml:18:13-71
+86
+87        <meta-data
+87-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:22:9-24:37
+88            android:name="com.google.android.play.billingclient.version"
+88-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:23:13-73
+89            android:value="8.0.0" />
+89-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:24:13-34
+90
+91        <activity
+91-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:26:9-30:75
+92            android:name="com.android.billingclient.api.ProxyBillingActivity"
+92-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:27:13-78
+93            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+93-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:28:13-96
+94            android:exported="false"
+94-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:29:13-37
+95            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+95-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:30:13-72
+96        <activity
+96-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:31:9-35:75
+97            android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+97-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:32:13-80
+98            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+98-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:33:13-96
+99            android:exported="false"
+99-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:34:13-37
+100            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+100-->[com.android.billingclient:billing:8.0.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\dc2853a0cef359256d6946c1f54d8c58\transformed\billing-8.0.0\AndroidManifest.xml:35:13-72
+101        <activity
+101-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\c1b0052ae712299163f2612d6db27779\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+102            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+102-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\c1b0052ae712299163f2612d6db27779\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+103            android:exported="false"
+103-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\c1b0052ae712299163f2612d6db27779\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+104            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+104-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\c1b0052ae712299163f2612d6db27779\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+105
+106        <meta-data
+106-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\535e9dd0a65eaa85bd344836d560144e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+107            android:name="com.google.android.gms.version"
+107-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\535e9dd0a65eaa85bd344836d560144e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+108            android:value="@integer/google_play_services_version" />
+108-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\535e9dd0a65eaa85bd344836d560144e\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+109
+110        <provider
+110-->[androidx.emoji2:emoji2:1.3.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+111            android:name="androidx.startup.InitializationProvider"
+111-->[androidx.emoji2:emoji2:1.3.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+112            android:authorities="com.englishclub.app.androidx-startup"
+112-->[androidx.emoji2:emoji2:1.3.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+113            android:exported="false" >
+113-->[androidx.emoji2:emoji2:1.3.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+114            <meta-data
+114-->[androidx.emoji2:emoji2:1.3.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+115                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+115-->[androidx.emoji2:emoji2:1.3.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+116                android:value="androidx.startup" />
+116-->[androidx.emoji2:emoji2:1.3.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\353d69426d62513a7e19e841051a3a44\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+117            <meta-data
+117-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\reemc\.gradle\caches\8.14.3\transforms\14a3b51da1167f75215e7e32d2231e74\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+118                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+118-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\reemc\.gradle\caches\8.14.3\transforms\14a3b51da1167f75215e7e32d2231e74\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+119                android:value="androidx.startup" />
+119-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\reemc\.gradle\caches\8.14.3\transforms\14a3b51da1167f75215e7e32d2231e74\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+120            <meta-data
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+121                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+122                android:value="androidx.startup" />
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+123        </provider>
+124
+125        <receiver
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+126            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+127            android:directBootAware="false"
+127-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+128            android:enabled="true"
+128-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+129            android:exported="true"
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+130            android:permission="android.permission.DUMP" >
+130-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+132                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+132-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+132-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+133            </intent-filter>
+134            <intent-filter>
+134-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+135                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+135-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+135-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+136            </intent-filter>
+137            <intent-filter>
+137-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+138                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+138-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+138-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+139            </intent-filter>
+140            <intent-filter>
+140-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+141                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+141-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+141-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\reemc\.gradle\caches\8.14.3\transforms\f95ab50c54d3211c648684c462933e30\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+142            </intent-filter>
+143        </receiver>
+144
+145        <service
+145-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\91cab33f7cebd26cffb6abbb3512dae5\transformed\transport-backend-cct-3.1.8\AndroidManifest.xml:28:9-34:19
+146            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+146-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\91cab33f7cebd26cffb6abbb3512dae5\transformed\transport-backend-cct-3.1.8\AndroidManifest.xml:29:13-103
+147            android:exported="false" >
+147-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\91cab33f7cebd26cffb6abbb3512dae5\transformed\transport-backend-cct-3.1.8\AndroidManifest.xml:30:13-37
+148            <meta-data
+148-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\91cab33f7cebd26cffb6abbb3512dae5\transformed\transport-backend-cct-3.1.8\AndroidManifest.xml:31:13-33:39
+149                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+149-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\91cab33f7cebd26cffb6abbb3512dae5\transformed\transport-backend-cct-3.1.8\AndroidManifest.xml:32:17-94
+150                android:value="cct" />
+150-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\91cab33f7cebd26cffb6abbb3512dae5\transformed\transport-backend-cct-3.1.8\AndroidManifest.xml:33:17-36
+151        </service>
+152        <service
+152-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\73e676baa5fcb8d621de99fba43c537e\transformed\transport-runtime-3.1.8\AndroidManifest.xml:26:9-30:19
+153            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+153-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\73e676baa5fcb8d621de99fba43c537e\transformed\transport-runtime-3.1.8\AndroidManifest.xml:27:13-117
+154            android:exported="false"
+154-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\73e676baa5fcb8d621de99fba43c537e\transformed\transport-runtime-3.1.8\AndroidManifest.xml:28:13-37
+155            android:permission="android.permission.BIND_JOB_SERVICE" >
+155-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\73e676baa5fcb8d621de99fba43c537e\transformed\transport-runtime-3.1.8\AndroidManifest.xml:29:13-69
+156        </service>
+157
+158        <receiver
+158-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\73e676baa5fcb8d621de99fba43c537e\transformed\transport-runtime-3.1.8\AndroidManifest.xml:32:9-34:40
+159            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+159-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\73e676baa5fcb8d621de99fba43c537e\transformed\transport-runtime-3.1.8\AndroidManifest.xml:33:13-132
+160            android:exported="false" />
+160-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\reemc\.gradle\caches\8.14.3\transforms\73e676baa5fcb8d621de99fba43c537e\transformed\transport-runtime-3.1.8\AndroidManifest.xml:34:13-37
+161    </application>
+162
+163</manifest>
